@@ -8,6 +8,9 @@ Work for both Byteward apps: the browser extension
 - [ ] **Link apps and websites**. Treat an Android app and its website as the same login, so
   one saved for either fills in both, e.g. using
   [Digital Asset Links](https://developers.google.com/digital-asset-links).
+- [ ] **Live updates on Android**. While the app is open, get vault changes and login requests
+  over a direct connection to the server, as the web and desktop apps do. Bitwarden's push
+  notifications can't reach Byteward, because they go through Bitwarden's own Firebase project.
 - [ ] **Move the extension to npm-update**. Consider making
   [npm-update](https://github.com/mikelward/npm-update) handle the extension, so it doesn't
   need Renovate as a second update tool. It would have to move exactly pinned versions, and
@@ -32,3 +35,8 @@ Work for both Byteward apps: the browser extension
   sends its version to the server. Builds are told apart by version code.
 - **Android release notes**. All of Bitwarden's changes become one line, "Include Bitwarden's
   latest changes".
+
+## Decisions
+
+- **No Firebase for now** (maintainer, 2026-12-30). A project of our own wouldn't bring push
+  notifications, only crash reports, and Play Console already shows basic ones.
