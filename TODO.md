@@ -17,11 +17,8 @@ Work for both Byteward apps: the browser extension
   do without a root `build` script.
 - [ ] **Turn on Android updates**. In `byteward-android`, create the `update` environment with
   `UPDATE_APP_ID` and `UPDATE_APP_PRIVATE_KEY`, and install that GitHub App on the repository.
-- [ ] **Set up Android releases**. Create the signing key, the Play Console app and the
-  `production` environment, following
-  [byteward-releases.md](https://github.com/mikelward/byteward-android/blob/main/docs/byteward-releases.md).
-- [ ] **Write the Play listing**. Description, screenshots, privacy policy, Data safety form and
-  accessibility declaration.
+- [ ] **Finish the Play listing**. Screenshots, privacy policy, Data safety form and
+  accessibility declaration. The icon, feature graphic and descriptions are done.
 
 ## Decisions needing review
 
@@ -35,6 +32,10 @@ Work for both Byteward apps: the browser extension
   sends its version to the server. Builds are told apart by version code.
 - **Android release notes**. All of Bitwarden's changes become one line, "Include Bitwarden's
   latest changes".
+- **Play listing**. The
+  [title, descriptions](https://github.com/mikelward/byteward-android/tree/main/play/listings/en-US)
+  and graphics live in `byteward-android` and overwrite anything typed into Play Console. The
+  text calls Byteward "unofficial" and says it isn't affiliated with Bitwarden.
 
 ## Decisions
 
