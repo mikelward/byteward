@@ -19,10 +19,6 @@ Work for both Byteward apps: the browser extension
   [byteward-releases.md](https://github.com/mikelward/byteward-android/blob/main/docs/byteward-releases.md).
 - [ ] **Write the Play listing**. Description, screenshots, privacy policy, Data safety form and
   accessibility declaration.
-- [ ] **Delete old debug prereleases**. Each code push to `byteward-android` adds one, and
-  nothing removes them.
-- [ ] **Stop Maven Central rate limits failing Android tests**. Downloads sometimes get error
-  429. Consider a mirror or a dependency cache.
 
 ## Decisions needing review
 
@@ -31,6 +27,7 @@ Work for both Byteward apps: the browser extension
 - **Android updates**. One pull request every Wednesday and Saturday, without major versions.
   The Bitwarden SDK only moves when upstream is merged.
 - **Debug APKs**. Every code push to `main` publishes one, rather than one a day or on demand.
+  Only the newest 10 are kept.
 - **Release version names**. They stay the same as Bitwarden's, e.g. 2026.11.0, because the app
   sends its version to the server. Builds are told apart by version code.
 - **Android release notes**. All of Bitwarden's changes become one line, "Include Bitwarden's
