@@ -17,8 +17,9 @@ Work for both Byteward apps: the browser extension
   [npm-update](https://github.com/mikelward/npm-update) handle the extension, so it doesn't
   need Renovate as a second update tool. It would have to move exactly pinned versions, and
   do without a root `build` script.
-- [ ] **Turn on Android updates**. In `byteward-android`, create the `update` environment with
-  `UPDATE_APP_ID` and `UPDATE_APP_PRIVATE_KEY`, and install that GitHub App on the repository.
+- [ ] **Turn on dependency updates**. In both `byteward-android` and `byteward-clients`, create the
+  `update` environment with `UPDATE_APP_ID` and `UPDATE_APP_PRIVATE_KEY`, and install that GitHub
+  App on the repository. Turn on Issues in both, so a failed run can report itself.
 - [ ] **Finish the Play listing**. In Play Console, add the link to the
   [privacy policy](https://github.com/mikelward/byteward-android/blob/main/docs/PRIVACY.md), and
   fill in the Data safety form and the accessibility declaration.
@@ -29,6 +30,9 @@ Work for both Byteward apps: the browser extension
   been out for five days. It skips major versions, the Bitwarden SDK and desktop-only packages.
 - **Android updates**. One pull request every Wednesday and Saturday, without major versions.
   The Bitwarden SDK only moves when upstream is merged.
+- **Rust updates**. One pull request every Wednesday and Saturday for the desktop app's Rust
+  libraries, whose checks run even though Byteward doesn't ship it. Libraries pinned to an exact
+  version only move with upstream, or by hand for a security fix.
 - **Debug APKs**. Every code push to `main` publishes one, rather than one a day or on demand.
   Only the newest 10 are kept.
 - **Release version names**. They stay the same as Bitwarden's, e.g. 2026.11.0, because the app
