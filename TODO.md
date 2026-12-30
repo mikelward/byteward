@@ -6,9 +6,6 @@ Work for both Byteward apps: the browser extension
 
 - [ ] **Review what bug reports contain**. After a few real ones, decide what to keep and what to
   filter out.
-- [ ] **Live updates on Android**. While the app is open, get vault changes and login requests
-  over a direct connection to the server, as the web and desktop apps do. Bitwarden's push
-  notifications can't reach Byteward, because they go through Bitwarden's own Firebase project.
 - [ ] **Move the extension to npm-update**. Consider making
   [npm-update](https://github.com/mikelward/npm-update) handle the extension, so it doesn't
   need Renovate as a second update tool. It would have to move exactly pinned versions, and
@@ -56,6 +53,9 @@ Work for both Byteward apps: the browser extension
 - **App-only logins**. Settings > Vault > App-only logins adds websites to logins saved earlier. All
   of them start turned on, including shared logins you can edit, so check the list before you tap
   Add websites. Only apps installed on the phone are checked.
+- **Live updates on Android**. Only the account in use gets them, so a login request for another
+  account doesn't show. The connection closes a minute after you leave the app, and it's never used
+  for a server without an https address.
 
 ## Decisions
 
