@@ -11,3 +11,7 @@ Work for both Byteward apps: the browser extension
 - [ ] **Update dependencies ourselves**. Consider whether to update dependencies in both apps
   between upstream syncs, e.g. to pick up security fixes sooner, or to keep waiting for
   Bitwarden. Weigh it against the extra conflicts at each sync.
+- [ ] **Move the extension to npm-update**. Consider making
+  [npm-update](https://github.com/mikelward/npm-update) handle the extension, so it doesn't
+  need Renovate as a second update tool. It would have to move exactly pinned versions, and
+  do without a root `build` script.
