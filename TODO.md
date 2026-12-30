@@ -8,3 +8,6 @@ Work for both Byteward apps: the browser extension
 - [ ] **Link apps and websites**. Treat an Android app and its website as the same login, so
   one saved for either fills in both, e.g. using
   [Digital Asset Links](https://developers.google.com/digital-asset-links).
+- [ ] **Update dependencies ourselves**. Consider whether to update dependencies in both apps
+  between upstream syncs, e.g. to pick up security fixes sooner, or to keep waiting for
+  Bitwarden. Weigh it against the extra conflicts at each sync.
