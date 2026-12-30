@@ -6,9 +6,6 @@ Work for both Byteward apps: the browser extension
 
 - [ ] **Review what bug reports contain**. After a few real ones, decide what to keep and what to
   filter out.
-- [ ] **Marker character in generated passwords**. An opt-in setting, off by default: the user
-  picks a character that every generated password includes, or starts with, so bug reports can
-  recognize and hide more passwords. Offer `/ ! $ _ & + - # *`.
 - [ ] **Link apps and websites**. Treat an Android app and its website as the same login, so
   one saved for either fills in both, e.g. using
   [Digital Asset Links](https://developers.google.com/digital-asset-links).
