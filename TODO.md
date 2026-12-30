@@ -6,10 +6,6 @@ Work for both Byteward apps: the browser extension
 
 - [ ] **Review what bug reports contain**. After a few real ones, decide what to keep and what to
   filter out.
-- [ ] **Use saved app logins on websites**. A website's login now fills in its Android app, and new
-  logins saved from an app include its website. A login saved earlier for only the app still
-  doesn't fill in on the website or in the extension. Offer to add the website to those logins.
-  Match exact hosts, not whole domains, because some apps use link domains shared with others.
 - [ ] **Live updates on Android**. While the app is open, get vault changes and login requests
   over a direct connection to the server, as the web and desktop apps do. Bitwarden's push
   notifications can't reach Byteward, because they go through Bitwarden's own Firebase project.
@@ -57,6 +53,9 @@ Work for both Byteward apps: the browser extension
   app. Ones set to match an exact host or address aren't.
 - **Saving an app's website**. If the app's name matches a verified domain, that domain is added to
   the new login. Otherwise up to five verified hosts are added, each matching only that host.
+- **App-only logins**. Settings > Vault > App-only logins adds websites to logins saved earlier. All
+  of them start turned on, including shared logins you can edit, so check the list before you tap
+  Add websites. Only apps installed on the phone are checked.
 
 ## Decisions
 
