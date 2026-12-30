@@ -21,8 +21,9 @@ Work for both Byteward apps: the browser extension
   do without a root `build` script.
 - [ ] **Turn on Android updates**. In `byteward-android`, create the `update` environment with
   `UPDATE_APP_ID` and `UPDATE_APP_PRIVATE_KEY`, and install that GitHub App on the repository.
-- [ ] **Finish the Play listing**. Screenshots, privacy policy, Data safety form and
-  accessibility declaration. The icon, feature graphic and descriptions are done.
+- [ ] **Finish the Play listing**. In Play Console, add the link to the
+  [privacy policy](https://github.com/mikelward/byteward-android/blob/main/docs/PRIVACY.md), and
+  fill in the Data safety form and the accessibility declaration.
 
 ## Decisions needing review
 
@@ -40,6 +41,13 @@ Work for both Byteward apps: the browser extension
   [title, descriptions](https://github.com/mikelward/byteward-android/tree/main/play/listings/en-US)
   and graphics live in `byteward-android` and overwrite anything typed into Play Console. The
   text calls Byteward "unofficial" and says it isn't affiliated with Bitwarden.
+- **Play screenshots**. The vault, a login, the generator and Duplicate logins, in the light
+  theme. CI draws them from made-up data; after a change to those screens they're redrawn and
+  committed by hand.
+- **Crash reports**. Turned off in the Android app, with their setting hidden, because Byteward has
+  nowhere to receive them.
+- **Privacy links**. About opens Byteward's policy. The link shown when creating an account still
+  opens Bitwarden's, because the account is with them.
 
 ## Decisions
 
