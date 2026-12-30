@@ -5,6 +5,16 @@ Work for both Byteward apps: the browser extension
 ([byteward-android](https://github.com/mikelward/byteward-android)).
 
 - [ ] **Dedupe flow**. Find duplicate logins and let the user review, merge or delete them.
+- [ ] **Extension bug reports**. Turn on the built-in log recorder, and replace the Bitwarden
+  support link with our own way to report a bug. Android comes first, in `byteward-android`.
+- [ ] **Review what bug reports contain**. After a few real ones, decide what to keep and what to
+  filter out.
+- [ ] **Marker character in generated passwords**. An opt-in setting, off by default: the user
+  picks a character that every generated password includes, or starts with, so bug reports can
+  recognize and hide more passwords. Offer `/ ! $ _ & + - # *`.
+- [ ] **Easier choice between personal and shared logins**. Make it quick to say whose a login is
+  when generating or saving a password, e.g. radio buttons instead of the vault dropdown.
+  Ideally the choice also sets which email addresses are suggested.
 - [ ] **Link apps and websites**. Treat an Android app and its website as the same login, so
   one saved for either fills in both, e.g. using
   [Digital Asset Links](https://developers.google.com/digital-asset-links).
