@@ -6,10 +6,6 @@ Work for both Byteward apps: the browser extension
 
 - [ ] **Review what bug reports contain**. After a few real ones, decide what to keep and what to
   filter out.
-- [ ] **Move the extension to npm-update**. Consider making
-  [npm-update](https://github.com/mikelward/npm-update) handle the extension, so it doesn't
-  need Renovate as a second update tool. It would have to move exactly pinned versions, and
-  do without a root `build` script.
 - [ ] **Turn on dependency updates**. In both `byteward-android` and `byteward-clients`, create the
   `update` environment with `UPDATE_APP_ID` and `UPDATE_APP_PRIVATE_KEY`, and install that GitHub
   App on the repository. Turn on Issues in both, so a failed run can report itself.
@@ -21,6 +17,9 @@ Work for both Byteward apps: the browser extension
 
 - **Extension updates**. Renovate opens one pull request every Monday, using versions that have
   been out for five days. It skips major versions, the Bitwarden SDK and desktop-only packages.
+- **Install scripts**. The extension's npm packages can't run their own code when they're
+  installed. An update that adds a package with an install script fails until someone denies or
+  allows it in `package.json`.
 - **Android updates**. One pull request every Wednesday and Saturday, without major versions.
   The Bitwarden SDK only moves when upstream is merged.
 - **Rust updates**. One pull request every Wednesday and Saturday for the desktop app's Rust
@@ -61,3 +60,6 @@ Work for both Byteward apps: the browser extension
 
 - **No Firebase for now** (maintainer, 2026-12-30). A project of our own wouldn't bring push
   notifications, only crash reports, and Play Console already shows basic ones.
+- **Renovate for the extension, not npm-update** (maintainer, 2026-12-30). npm-update refuses a batch
+  when any indirect dependency crosses a major version. With about 3,400 packages, a trial hit
+  that dozens of times, and retrying one package at a time would take many hours.
