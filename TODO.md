@@ -6,9 +6,10 @@ Work for both Byteward apps: the browser extension
 
 - [ ] **Review what bug reports contain**. After a few real ones, decide what to keep and what to
   filter out.
-- [ ] **Link apps and websites**. Treat an Android app and its website as the same login, so
-  one saved for either fills in both, e.g. using
-  [Digital Asset Links](https://developers.google.com/digital-asset-links).
+- [ ] **Use saved app logins on websites**. A website's login now fills in its Android app, and new
+  logins saved from an app include its website. A login saved earlier for only the app still
+  doesn't fill in on the website or in the extension. Offer to add the website to those logins.
+  Match exact hosts, not whole domains, because some apps use link domains shared with others.
 - [ ] **Live updates on Android**. While the app is open, get vault changes and login requests
   over a direct connection to the server, as the web and desktop apps do. Bitwarden's push
   notifications can't reach Byteward, because they go through Bitwarden's own Firebase project.
@@ -45,6 +46,13 @@ Work for both Byteward apps: the browser extension
   nowhere to receive them.
 - **Privacy links**. About opens Byteward's policy. The link shown when creating an account still
   opens Bitwarden's, because the account is with them.
+- **Unverified apps**. A login matched only by an app's package name is still offered, listed
+  last with a yellow "Unverified app" warning. There's no extra step to confirm. Android 11 and
+  older can't verify websites, so the warning shows more often there.
+- **Website logins in apps**. Only logins that match by base domain are offered in the website's
+  app. Ones set to match an exact host or address aren't.
+- **Saving an app's website**. If the app's name matches a verified domain, that domain is added to
+  the new login. Otherwise up to five verified hosts are added, each matching only that host.
 
 ## Decisions
 
